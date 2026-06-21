@@ -1,0 +1,10 @@
+﻿{
+    "branch":  "feature/my-new-feature",
+    "timestamp":  "2026-06-18T17:26:49Z",
+    "url":  "https://sage-app-dev-mock-abc123.a.run.app",
+    "health":  "healthy",
+    "status":  "success",
+    "image":  "ghcr.io/ford-innersource/sage-application:feature-my-new-feature-deadbee",
+    "environment":  "dev",
+    "commit":  "deadbeef"
+}

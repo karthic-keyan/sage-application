@@ -1,0 +1,40 @@
+apiVersion: plaas/v1
+kind: Application
+metadata:
+  name: sage-application
+  team: cloud-native-dev
+
+environments:
+  dev:
+    project-id: ford-dev-project-mock
+    region: us-central1
+    service-name: sage-app-dev
+    min-instances: 0
+    max-instances: 3
+    cpu: "1"
+    memory: "512Mi"
+    port: 8080
+    env-vars:
+      APP_ENV: development
+      LOG_LEVEL: debug
+    secrets:
+      - name: DB_CONNECTION
+        source: dev-db-secret
+    health-check:
+      path: /health
+      initial-delay-seconds: 5
+      timeout-seconds: 3
+
+  staging:
+    project-id: ford-staging-project
+    region: us-central1
+    service-name: sage-app-staging
+    min-instances: 1
+    max-instances: 5
+
+  production:
+    project-id: ford-prod-project
+    region: us-central1
+    service-name: sage-app-prod
+    min-instances: 2
+    max-instances: 10

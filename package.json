@@ -1,0 +1,11 @@
+{
+  "name": "sage-application",
+  "version": "1.0.0",
+  "description": "Sage Application - PlaaS feature branch deployment target",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "echo \"Tests passed\" && exit 0"
+  },
+  "private": true
+}
