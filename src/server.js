@@ -10,7 +10,7 @@ const server = http.createServer((req, res) => {
     return;
   }
   res.writeHead(200, { 'Content-Type': 'text/plain' });
-  res.end(`sage-application running in ${APP_ENV}\n`);
+  res.end(`sage-application running in feature branch -3 \n`);
 });
 
 server.listen(PORT, () => {
